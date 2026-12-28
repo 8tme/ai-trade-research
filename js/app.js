@@ -44,7 +44,7 @@ function loadBars(id) {
 
 async function loadQuotesSnapshot() {
   try {
-    const res = await fetch("data/quotes.json");
+    const res = await fetch("data/quotes.json", { cache: "no-cache" });
     if (!res.ok) throw new Error("no snapshot quotes");
     state.quotes = await res.json();
   } catch {
@@ -254,7 +254,7 @@ async function loadUniverse() {
   try {
     return await getJson("/api/universe");
   } catch {
-    const res = await fetch("universe.json");
+    const res = await fetch("universe.json", { cache: "no-cache" });
     if (!res.ok) throw new Error("观察池加载失败");
     return res.json();
   }

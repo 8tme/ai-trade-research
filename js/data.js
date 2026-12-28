@@ -5,7 +5,7 @@ async function fetchWithTimeout(url, ms = 7000) {
   const ctrl = new AbortController();
   const timer = setTimeout(() => ctrl.abort(), ms);
   try {
-    const res = await fetch(url, { signal: ctrl.signal });
+    const res = await fetch(url, { signal: ctrl.signal, cache: "no-cache" });
     if (!res.ok) throw new Error(`行情 ${res.status}`);
     return res;
   } finally {
