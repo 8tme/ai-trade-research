@@ -1,38 +1,38 @@
 {
   "300308": {
-    "pe": 14.64,
+    "pe": 16.76,
     "price": 370.39,
     "changePct": 2.39,
     "time": "2026-12-28"
   },
   "300502": {
-    "pe": 14.64,
+    "pe": 15.23,
     "price": 159.15,
     "changePct": 1.78,
     "time": "2026-12-28"
   },
   "688981": {
-    "pe": null,
+    "pe": 111.99,
     "price": 111.65,
-    "changePct": -3.3333333333333286,
+    "changePct": -3.33,
     "time": "2026-12-28"
   },
   "MU": {
-    "pe": null,
+    "pe": 6.86,
     "price": 760.19,
-    "changePct": -1.4059115728311373,
+    "changePct": -1.41,
     "time": "2026-12-24"
   },
   "WDC": {
-    "pe": null,
+    "pe": 12.65,
     "price": 359.77,
-    "changePct": -0.7859467210854401,
+    "changePct": -0.79,
     "time": "2026-12-24"
   },
   "STX": {
-    "pe": null,
+    "pe": 31.57,
     "price": 601.03,
-    "changePct": -0.838131692267087,
+    "changePct": -0.84,
     "time": "2026-12-24"
   },
   "000660": {
@@ -48,103 +48,103 @@
     "time": "2026-12-28"
   },
   "NVDA": {
-    "pe": null,
+    "pe": 15.23,
     "price": 141.83,
-    "changePct": 0.7243803707123146,
+    "changePct": 0.72,
     "time": "2026-12-24"
   },
   "TSM": {
-    "pe": null,
+    "pe": 22.75,
     "price": 348.11,
-    "changePct": -0.4973560097184533,
+    "changePct": -0.5,
     "time": "2026-12-24"
   },
   "AVGO": {
-    "pe": null,
+    "pe": 42.79,
     "price": 398.38,
-    "changePct": -0.31777805579881946,
+    "changePct": -0.32,
     "time": "2026-12-24"
   },
   "AMD": {
-    "pe": null,
+    "pe": 104.36,
     "price": 481.1,
-    "changePct": -1.337106763463349,
+    "changePct": -1.34,
     "time": "2026-12-24"
   },
   "ASML": {
-    "pe": null,
+    "pe": 33.85,
     "price": 1344.54,
-    "changePct": -1.4996227133867173,
+    "changePct": -1.5,
     "time": "2026-12-24"
   },
   "AMAT": {
-    "pe": null,
+    "pe": 23.58,
     "price": 297.52,
-    "changePct": -1.5225738117304457,
+    "changePct": -1.52,
     "time": "2026-12-24"
   },
   "002371": {
-    "pe": null,
+    "pe": 62.53,
     "price": 496.76,
-    "changePct": 0.7422429527479149,
+    "changePct": 0.74,
     "time": "2026-12-28"
   },
   "GOOGL": {
-    "pe": 15.28,
+    "pe": 15.3,
     "price": 292.91,
     "changePct": 1.21,
     "time": "2026-12-24"
   },
   "MSFT": {
-    "pe": 24.3,
+    "pe": 24.35,
     "price": 466.63,
     "changePct": 1.4,
     "time": "2026-12-24"
   },
   "META": {
-    "pe": 25.42,
+    "pe": 25.13,
     "price": 736.89,
     "changePct": 0.91,
     "time": "2026-12-24"
   },
   "AMZN": {
-    "pe": 22,
+    "pe": 22.17,
     "price": 274.21,
-    "changePct": 0.36,
+    "changePct": 0.35,
     "time": "2026-12-24"
   },
   "ORCL": {
-    "pe": 21.24,
+    "pe": 20.48,
     "price": 120.04,
     "changePct": 1.88,
     "time": "2026-12-24"
   },
   "VRT": {
-    "pe": 34.06,
+    "pe": 34.68,
     "price": 185.55,
     "changePct": -0.76,
     "time": "2026-12-24"
   },
   "ANET": {
-    "pe": 62.36,
+    "pe": 62.88,
     "price": 234.54,
     "changePct": 1.17,
     "time": "2026-12-24"
   },
   "02513": {
-    "pe": -42.14,
-    "price": 432.8,
-    "changePct": -8.11,
+    "pe": -40.51,
+    "price": 432.2,
+    "changePct": -8.24,
     "time": "2026-12-28"
   },
   "00100": {
-    "pe": -6.27,
-    "price": 252.8,
-    "changePct": -2.32,
+    "pe": -6.12,
+    "price": 253,
+    "changePct": -2.24,
     "time": "2026-12-28"
   },
   "AAPL": {
-    "pe": 38.01,
+    "pe": 38.49,
     "price": 345.67,
     "changePct": 0.95,
     "time": "2026-12-24"
