@@ -170,7 +170,7 @@ function buildValuation(payload, universe, peerQuotes) {
   const median = pes.length ? pes[Math.floor(pes.length / 2)] : null;
   const pe = payload.quote.pe != null && payload.quote.pe !== 0 ? payload.quote.pe : null;
   let stance = "倍数缺失，估值只作背景。";
-  if (payload.meta.id === "SMH") stance = "ETF 不做个股市盈率比较，只作板块温度计。";
+  if (payload.meta.id === "SMH" || payload.meta.id === "BOT") stance = "基金产品不做个股 PE 比较，只作板块温度计。";
   else if (pe != null && pe < 0) stance = "公司仍亏损，PE 无意义，改看收入增速、毛利率和再融资。";
   else if (pe != null && median != null) {
     const prem = ((pe - median) / median) * 100;
@@ -180,7 +180,9 @@ function buildValuation(payload, universe, peerQuotes) {
         ? `PE ${pe.toFixed(1)}，低于同组中位数 ${median.toFixed(1)} 约 ${Math.abs(prem).toFixed(0)}%。`
         : `PE ${pe.toFixed(1)}，接近同组中位数 ${median.toFixed(1)}。`;
   } else if (pe != null) {
-    stance = `当前 PE ${pe.toFixed(1)}。`;
+    stance = pe > 150
+      ? `当前 PE ${pe.toFixed(1)}，高得失去比较意义，只作背景。`
+      : `当前 PE ${pe.toFixed(1)}。`;
   }
   return { pe, median, stance, peers: peers.map((p) => p.id) };
 }

@@ -6,6 +6,27 @@
   ],
   "sectors": [
     {
+      "id": "server",
+      "name": "AI服务器与云算力",
+      "chain": "芯片与整机 → 服务器/机柜 → 云与新云 → 软件与广告变现",
+      "cycle": "订单跟着云厂商资本开支走。整机厂利润薄、拼交付与客户集中度；新云拼融资与上电速度；软件看变现效率。",
+      "valuationNote": "整机厂看毛利率与大客户占比，云与软件看经营利润和自由现金流，不能只看收入增速。"
+    },
+    {
+      "id": "semi",
+      "name": "芯片与半导体",
+      "chain": "设备/材料 → 设计 → 代工与先进封装 → GPU/ASIC/互连芯片 → 服务器",
+      "cycle": "AI 资本开支仍在扩张，但 2028 年增速可能下台阶。定制芯片出货份额上升，不自动等于 GPU 收入下降。",
+      "valuationNote": "设备与代工看订单能见度；设计公司看份额与毛利率能否守住。"
+    },
+    {
+      "id": "optical",
+      "name": "光模块与光电材料",
+      "chain": "光芯片/衬底材料 → 光器件 → 光模块 → 交换机与集群互连",
+      "cycle": "800G/1.6T 放量期，ASP 年降是常态。上游光芯片与衬底材料供给更紧，议价权好于组装环节。",
+      "valuationNote": "模块厂看速率代际与客户结构，材料与器件看供给稀缺性，不能只按出货量给倍数。"
+    },
+    {
       "id": "memory",
       "name": "存储",
       "chain": "晶圆 → DRAM/NAND/HBM → 模组与 SSD → 服务器与手机",
@@ -13,18 +34,32 @@
       "valuationNote": "存储股看中周期利润，不宜把短缺年 PE 线性外推。"
     },
     {
-      "id": "semi",
-      "name": "半导体",
-      "chain": "设备/材料 → 设计 → 代工与先进封装 → GPU/ASIC → 服务器",
-      "cycle": "AI 资本开支仍在扩张，但 2028 年增速可能下台阶。定制芯片出货份额上升，不自动等于 GPU 收入下降。",
-      "valuationNote": "设备与代工看订单能见度；设计公司看份额与毛利率能否守住。"
+      "id": "power",
+      "name": "电力与燃料电池",
+      "chain": "电网与发电 → 燃机/燃料电池 → 供配电与冷却 → 机房上电",
+      "cycle": "缺电是硬约束，但项目制收入确认慢，签约额到收入和并网之间有明显滞后。",
+      "valuationNote": "看在手订单、交付节奏与经营现金流，警惕只讲签约额不讲上电。"
     },
     {
       "id": "ai",
-      "name": "AI",
-      "chain": "电力与机房 → 云与新云 → 模型与应用 → 光模块与网络",
+      "name": "AI模型与平台",
+      "chain": "云基础设施 → 模型与应用 → 企业工作流",
       "cycle": "上游订单真实，下游收入与资本开支仍不匹配。模型股收入规模小、再融资频繁。",
       "valuationNote": "云平台可用经营利润验证；模型股更适合卫星仓，先看收入与毛利率。"
+    },
+    {
+      "id": "robot",
+      "name": "机器人",
+      "chain": "传感器/执行器 → 本体与系统集成 → 行业应用",
+      "cycle": "主题弹性大，收入兑现慢于股价。基金产品适合做板块温度计，不适合套个股估值。",
+      "valuationNote": "个股看订单与量产进度；基金只看趋势，不看 PE。"
+    },
+    {
+      "id": "space",
+      "name": "商业航天",
+      "chain": "火箭与卫星制造 → 发射服务 → 卫星互联网与数据服务",
+      "cycle": "发射频次与政府订单驱动，资本开支重、盈利周期长，股价对发射成败和增发敏感。",
+      "valuationNote": "早期公司看收入增速、发射节奏与现金储备，PE 在多数阶段无意义。"
     },
     {
       "id": "tech",
@@ -35,31 +70,50 @@
     }
   ],
   "tickers": [
-    { "id": "MU", "name": "美光", "sector": "memory", "source": "tencent", "symbol": "usMU.OQ", "ccy": "USD" },
-    { "id": "WDC", "name": "西部数据", "sector": "memory", "source": "tencent", "symbol": "usWDC.OQ", "ccy": "USD" },
-    { "id": "STX", "name": "希捷", "sector": "memory", "source": "tencent", "symbol": "usSTX.OQ", "ccy": "USD" },
-    { "id": "000660", "name": "SK海力士", "sector": "memory", "source": "naver", "symbol": "000660", "ccy": "KRW" },
-    { "id": "005930", "name": "三星电子", "sector": "memory", "source": "naver", "symbol": "005930", "ccy": "KRW" },
+    { "id": "DELL", "name": "戴尔", "sector": "server", "source": "tencent", "symbol": "usDELL.N", "ccy": "USD" },
+    { "id": "HPE", "name": "慧与", "sector": "server", "source": "tencent", "symbol": "usHPE.N", "ccy": "USD" },
+    { "id": "SMCI", "name": "超微电脑", "sector": "server", "source": "tencent", "symbol": "usSMCI.OQ", "ccy": "USD" },
+    { "id": "NBIS", "name": "Nebius", "sector": "server", "source": "tencent", "symbol": "usNBIS.OQ", "ccy": "USD" },
+    { "id": "APP", "name": "AppLovin", "sector": "server", "source": "tencent", "symbol": "usAPP.OQ", "ccy": "USD" },
     { "id": "NVDA", "name": "英伟达", "sector": "semi", "source": "tencent", "symbol": "usNVDA.OQ", "ccy": "USD" },
-    { "id": "TSM", "name": "台积电", "sector": "semi", "source": "tencent", "symbol": "usTSM.N", "ccy": "USD" },
-    { "id": "AVGO", "name": "博通", "sector": "semi", "source": "tencent", "symbol": "usAVGO.OQ", "ccy": "USD" },
+    { "id": "ALAB", "name": "Astera Labs", "sector": "semi", "source": "tencent", "symbol": "usALAB.OQ", "ccy": "USD" },
+    { "id": "CRDO", "name": "Credo", "sector": "semi", "source": "tencent", "symbol": "usCRDO.OQ", "ccy": "USD" },
     { "id": "AMD", "name": "AMD", "sector": "semi", "source": "tencent", "symbol": "usAMD.OQ", "ccy": "USD" },
+    { "id": "MRVL", "name": "迈威尔", "sector": "semi", "source": "tencent", "symbol": "usMRVL.OQ", "ccy": "USD" },
+    { "id": "AVGO", "name": "博通", "sector": "semi", "source": "tencent", "symbol": "usAVGO.OQ", "ccy": "USD" },
+    { "id": "TSM", "name": "台积电", "sector": "semi", "source": "tencent", "symbol": "usTSM.N", "ccy": "USD" },
     { "id": "ASML", "name": "阿斯麦", "sector": "semi", "source": "tencent", "symbol": "usASML.OQ", "ccy": "USD" },
     { "id": "AMAT", "name": "应用材料", "sector": "semi", "source": "tencent", "symbol": "usAMAT.OQ", "ccy": "USD" },
     { "id": "688981", "name": "中芯国际", "sector": "semi", "source": "tencent", "symbol": "sh688981", "ccy": "CNY" },
     { "id": "002371", "name": "北方华创", "sector": "semi", "source": "tencent", "symbol": "sz002371", "ccy": "CNY" },
+    { "id": "SMH", "name": "半导体ETF", "sector": "semi", "source": "tencent", "symbol": "usSMH.OQ", "ccy": "USD" },
+    { "id": "AXTI", "name": "AXT", "sector": "optical", "source": "tencent", "symbol": "usAXTI.OQ", "ccy": "USD" },
+    { "id": "COHR", "name": "Coherent", "sector": "optical", "source": "tencent", "symbol": "usCOHR.N", "ccy": "USD" },
+    { "id": "AAOI", "name": "应用光电", "sector": "optical", "source": "tencent", "symbol": "usAAOI.OQ", "ccy": "USD" },
+    { "id": "LITE", "name": "Lumentum", "sector": "optical", "source": "tencent", "symbol": "usLITE.OQ", "ccy": "USD" },
+    { "id": "300308", "name": "中际旭创", "sector": "optical", "source": "tencent", "symbol": "sz300308", "ccy": "CNY" },
+    { "id": "300502", "name": "新易盛", "sector": "optical", "source": "tencent", "symbol": "sz300502", "ccy": "CNY" },
+    { "id": "MU", "name": "美光", "sector": "memory", "source": "tencent", "symbol": "usMU.OQ", "ccy": "USD" },
+    { "id": "SNDK", "name": "闪迪", "sector": "memory", "source": "tencent", "symbol": "usSNDK.OQ", "ccy": "USD" },
+    { "id": "WDC", "name": "西部数据", "sector": "memory", "source": "tencent", "symbol": "usWDC.OQ", "ccy": "USD" },
+    { "id": "STX", "name": "希捷", "sector": "memory", "source": "tencent", "symbol": "usSTX.OQ", "ccy": "USD" },
+    { "id": "PENG", "name": "Penguin Solutions", "sector": "memory", "source": "tencent", "symbol": "usPENG.OQ", "ccy": "USD" },
+    { "id": "000660", "name": "SK海力士", "sector": "memory", "source": "naver", "symbol": "000660", "ccy": "KRW" },
+    { "id": "005930", "name": "三星电子", "sector": "memory", "source": "naver", "symbol": "005930", "ccy": "KRW" },
+    { "id": "VRT", "name": "Vertiv", "sector": "power", "source": "tencent", "symbol": "usVRT.N", "ccy": "USD" },
+    { "id": "VST", "name": "Vistra", "sector": "power", "source": "tencent", "symbol": "usVST.N", "ccy": "USD" },
+    { "id": "BE", "name": "Bloom Energy", "sector": "power", "source": "tencent", "symbol": "usBE.N", "ccy": "USD" },
     { "id": "GOOGL", "name": "Alphabet", "sector": "ai", "source": "tencent", "symbol": "usGOOGL.OQ", "ccy": "USD" },
     { "id": "MSFT", "name": "微软", "sector": "ai", "source": "tencent", "symbol": "usMSFT.OQ", "ccy": "USD" },
     { "id": "META", "name": "Meta", "sector": "ai", "source": "tencent", "symbol": "usMETA.OQ", "ccy": "USD" },
     { "id": "AMZN", "name": "亚马逊", "sector": "ai", "source": "tencent", "symbol": "usAMZN.OQ", "ccy": "USD" },
     { "id": "ORCL", "name": "甲骨文", "sector": "ai", "source": "tencent", "symbol": "usORCL.N", "ccy": "USD" },
-    { "id": "VRT", "name": "Vertiv", "sector": "ai", "source": "tencent", "symbol": "usVRT.N", "ccy": "USD" },
     { "id": "ANET", "name": "Arista", "sector": "ai", "source": "tencent", "symbol": "usANET.N", "ccy": "USD" },
-    { "id": "300308", "name": "中际旭创", "sector": "ai", "source": "tencent", "symbol": "sz300308", "ccy": "CNY" },
-    { "id": "300502", "name": "新易盛", "sector": "ai", "source": "tencent", "symbol": "sz300502", "ccy": "CNY" },
     { "id": "02513", "name": "智谱", "sector": "ai", "source": "tencent", "symbol": "hk02513", "ccy": "HKD" },
     { "id": "00100", "name": "MiniMax", "sector": "ai", "source": "tencent", "symbol": "hk00100", "ccy": "HKD" },
-    { "id": "AAPL", "name": "苹果", "sector": "tech", "source": "tencent", "symbol": "usAAPL.OQ", "ccy": "USD" },
-    { "id": "SMH", "name": "半导体ETF", "sector": "semi", "source": "tencent", "symbol": "usSMH.OQ", "ccy": "USD" }
+    { "id": "BOT", "name": "机器人策略基金", "sector": "robot", "source": "tencent", "symbol": "usBOT.OQ", "ccy": "USD" },
+    { "id": "SPCX", "name": "SpaceX", "sector": "space", "source": "tencent", "symbol": "usSPCX.OQ", "ccy": "USD" },
+    { "id": "RKLB", "name": "Rocket Lab", "sector": "space", "source": "tencent", "symbol": "usRKLB.OQ", "ccy": "USD" },
+    { "id": "AAPL", "name": "苹果", "sector": "tech", "source": "tencent", "symbol": "usAAPL.OQ", "ccy": "USD" }
   ]
 }
