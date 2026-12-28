@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI 产业链研究：供需、资本开支与投资判断</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="report.css" />
+  <link rel="stylesheet" href="site-nav.css" />
+</head>
+<body>
+<nav class="site-nav" aria-label="站点导航">
+  <a class="site-brand" href="index.html">AI 产业链研究 · 交易台</a>
+  <div>
+    <a href="index.html" class="active">行业研究</a>
+    <a href="trade.html">交易研究台</a>
+  </div>
+</nav>
+  <header class="mast">
+    <div>
+      <p class="kicker">独立研究备忘录 · 数据截至 2026-12-28</p>
+      <h1>AI 产业链：错配、泡沫与三年资本开支</h1>
+    </div>
+    <div class="mast-meta">
+      <strong>研究范围</strong>
+      算力芯片、存储、封装、电力冷却、光互联<br />
+      模型商业化、中美竞争、估值与反证
+    </div>
+  </header>
+
+  <div class="shell">
+    <nav class="toc" aria-label="目录">
+      <p>章节</p>
+      <a href="#judgment">投资判断</a>
+      <a href="#gpu">GPU 与定制芯片</a>
+      <a href="#memory">HBM / DRAM / NAND</a>
+      <a href="#package">先进封装</a>
+      <a href="#infra">电力、液冷、光模块</a>
+      <a href="#labs">模型商业化</a>
+      <a href="#compete">OpenAI / Google / Anthropic</a>
+      <a href="#china">智谱与 MiniMax</a>
+      <a href="#capex">三年资本开支</a>
+      <a href="#mismatch">错配与泡沫</a>
+      <a href="#sources">来源与口径</a>
+    </nav>
+
+    <main>
+      <section id="judgment">
+        <div class="verdict">
+          <div class="verdict-main">
+            <h2>先给判断</h2>
+            <p class="lead">2027 年仍是供给约束年，2028 年才是周期检验年。硬件短缺尚未结束，但资本开支增速将从翻倍回落到低双位数；供应商利润可以在没有全面过剩的情况下先掉下来。</p>
+            <p>当前更像“高回报硬件周期 + 高估值应用层 + 融资结构变脆”的叠加，而不是 2000 年那种大量闲置光纤。GPU 租赁价格仍在上升，云厂商积压订单仍在扩大，NVIDIA 自己也说供给瓶颈至少看到 2028 财年末。反证同样硬：OpenAI 年化收入在 9–11 月停在约 500 亿美元，NAND 合约价已先跌，五大云厂商资本开支强度逼近收入的一半，模型层 token 价格一年内大幅下行。</p>
+            <p>配置上优先电力与并网、HBM、先进封装和有经营现金流的云平台；对存储周期股、光模块高增长外推、以及收入规模仍小的模型股保持折价。</p>
+          </div>
+          <div class="stance">
+            <article>
+              <span class="tag over">超配观察</span>
+              <b>电力设备、HBM、台积电封装</b>
+              <span>物理瓶颈比叙事更硬。燃气轮机交付约 36 个月，HBM 2027 年仍售罄。</span>
+            </article>
+            <article>
+              <span class="tag hold">中性偏多</span>
+              <b>NVIDIA、Alphabet、光模块龙头</b>
+              <span>盈利真实，但治理、出口管制和 2028 年增速下台阶都要计入。</span>
+            </article>
+            <article>
+              <span class="tag under">低配 / 回避核心仓</span>
+              <b>NAND、高杠杆新云、模型股高估值</b>
+              <span>消费存储已现裂口；模型公司收入与市值仍差两个数量级。</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="gpu">
+        <h2>GPU 与定制芯片</h2>
+        <p>NVIDIA 2026 财年数据中心收入 1,937 亿美元。进入 2027 财年后继续加速：截至 2026 年 7 月 26 日的第二财季，数据中心收入 890 亿美元，同比 +117%；截至 10 月 25 日的第三财季，总收入 1,158 亿美元，数据中心 1,076 亿美元，同比 +110%。第四财季指引 1,300 亿美元 ±3%，且不计入中国数据中心算力收入。公司把 2028 财年收入增速从约 70% 上修到约 75%，并明确这是供给约束下的数字，客户需求指向更高。</p>
+        <div class="metrics">
+          <div><strong>1,076 亿</strong><span>NVIDIA 第三财季数据中心收入，美元</span></div>
+          <div><strong>74.8%</strong><span>同期 GAAP 毛利率</span></div>
+          <div><strong>2,790 亿</strong><span>截至 7 月的供应承诺，较上季 1,190 亿上修</span></div>
+          <div><strong>15.2x</strong><span>12 月 24 日 trailing PE，收盘价 141.83 美元</span></div>
+        </div>
+        <div class="debate">
+          <article class="bull">
+            <h4>多头：短缺仍在，估值已压缩</h4>
+            <p>第三财季 Vera Rubin 首季出货贡献近 200 亿美元，是公司史上最快产品爬坡。云产业积压订单从 2 万亿升至 2.5 万亿美元。12 月下旬股价对应约 15 倍 trailing 盈利，低于标普 500。若 2028 财年真能增长约 75%，当前倍数并不贵。</p>
+          </article>
+          <article class="bear">
+            <h4>空头：份额、治理与客户自研</h4>
+            <p>DigiTimes 估计 NVIDIA 占全球 HBM 位需求的比重将从 2025 年的 69.9% 降到 2027 年的 38.6%，Google 升至 33.3%。定制 ASIC 出货量可能在 2027 年首次超过 GPU。11 月黄仁勋短暂辞职又复职，叠加出口管制与内控缺陷披露，市场给的是治理折价，不只是周期折价。</p>
+          </article>
+        </div>
+        <div class="callout">
+          <strong>本节判断</strong>
+          NVIDIA 的收入和毛利率仍是产业锚，CUDA 与整机柜交付能力短期难被替代。真正的风险是 2028 年后增速下台阶，以及大客户把可预测推理负载迁到 TPU / Trainium。低 PE 只有在盈利不掉的前提下才成立。
+        </div>
+      </section>
+
+      <section id="memory">
+        <h2>HBM、DRAM 与 NAND</h2>
+        <p>存储已经分成两条曲线。HBM 仍紧：美光 12 月 17 日表示 2027 日历年 HBM 已售罄，价格和数量敲定，且显著高于 2026 年；行业 HBM 市场规模 2027 年有望接近 2,000 亿美元。美光截至 12 月 3 日的财季收入 636 亿美元，毛利率 86.7%。SK 海力士第三季度收入 104.6 万亿韩元，营业利润率约 80%。</p>
+        <p>通用 DRAM 与 NAND 开始出现裂口。DRAMeXchange 显示 11 月消费级 NAND 合约价约跌 8%，近两年首次。TrendForce 把 2027 年 DRAM 供需从短缺 0.6% 改成过剩 3%，并预计 NAND 合约价上半年转跌。摩根大通预计存储价格 2027 年上半年见顶，2028 年 NAND 约跌 23%、通用 DRAM 约跌 10%，HBM 均价仍可再涨约 15%。</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>口径</th><th>多方证据</th><th>反证</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>HBM 份额</td>
+                <td>Counterpoint：2026Q3 SK 海力士 44%、三星 35%、美光 21%</td>
+                <td>TrendForce 预测 2027 年收入份额变为三星 40%、海力士 32%、美光 23%</td>
+              </tr>
+              <tr>
+                <td>晶圆挤占</td>
+                <td>HBM 约占 DRAM 晶圆 23%，2027 年接近 30%；同等容量耗片是普通 DRAM 的 3–4 倍</td>
+                <td>消费电子被高价反噬，2026Q3 全球手机产量同比约 -19.9%</td>
+              </tr>
+              <tr>
+                <td>中国需求</td>
+                <td>国产 AI 芯片仍依赖进口 HBM，企业在囤货</td>
+                <td>美国 11 月 19 日限制中国主体远程使用先进算力，云厂商边际采购转弱</td>
+              </tr>
+            </tbody>
+            <caption>HBM 短缺与通用存储转弱可以同时成立，因为晶圆被 HBM 抽走后，消费级供给反而更紧或更乱，取决于厂商如何分配产能。</caption>
+          </table>
+        </div>
+        <div class="callout">
+          <strong>本节判断</strong>
+          2027 年继续超配 HBM 与服务器 DRAM，低配 NAND 和消费存储。美光 87% 量级毛利率本身就是周期高位信号：短缺可以延长，利润率很难再上台阶。
+        </div>
+      </section>
+
+      <section id="package">
+        <h2>先进封装</h2>
+        <p>台积电 2026 年第三季度收入 467.2 亿美元，同比 +41.2%，毛利率 66.4%，高性能计算占收入 68%。公司不单独披露 CoWoS 收入。卖方估计先进封装约占 2026 年收入 10%–12%。魏哲家在 10 月电话会上说，5 倍光罩尺寸封装已量产，客户仍把 CoWoS 当作首选，后端产能“略紧”。</p>
+        <p>摩根大通 12 月 18 日把台积电 CoWoS 产能看到 2027 年底约 19.5 万片/月、2028 年底约 22 万片/月，并首次下调 2026–2028 年需求 4%/5%/6%，理由是 Rubin 爬坡偏慢、Trainium 3 偏慢。该行认为供需缺口到 2028 年大体弥合。凯基证券 9 月仍看到 2027 年 15%–20% 缺口，并提醒 ABF 载板和 HBM 可能比封装产能更紧。</p>
+        <div class="debate">
+          <article class="bull">
+            <h4>多头：封装仍是交付闸门</h4>
+            <p>大尺寸 CoWoS-L、CPU 也开始用 CoWoS，ASIC 新项目会继续吃产能。日月光、Amkor 接走外溢订单，设备商订单已经先反映扩产。</p>
+          </article>
+          <article class="bear">
+            <h4>空头：瓶颈正在从封装滑向电力和融资</h4>
+            <p>若 2028 年封装缺口闭合，而数据中心仍缺电，芯片可能提前出货、延后上电。那时封装厂的订单能见度会先于 GPU 厂恶化。</p>
+          </article>
+        </div>
+        <div class="callout">
+          <strong>本节判断</strong>
+          2027 年台积电与先进封装仍是核心持仓；2028 年要开始区分“产能扩张受益”和“缺口闭合后的估值回落”。
+        </div>
+      </section>
+
+      <section id="infra">
+        <h2>数据中心、电力、液冷与光模块</h2>
+        <p>摩根士丹利 9 月把美国数据中心电力缺口上修到 2028 年累计 33GW，约占所需新增电力 97GW 的 34%。即便计入表后燃气轮机、燃料电池和核电共址，缺口仍在。GE Vernova 三季度末燃气发电在手订单加机位预留约 122GW，从下单到投运大约 36 个月。Vertiv 第三季度销售 43.13 亿美元，同比 +61%，有机订单翻倍以上；管理层确认液冷占比上升，但拒绝拆分收入。</p>
+        <p>光模块仍在放量。中际旭创 2026 年上半年收入 417.8 亿元，同比 +182.5%；前三季度 695.5 亿元。新易盛前三季度收入 318.5 亿元，同比 +93.0%，但第三季度环比回落，公司与卖方都提到物料、客户提货和泰国物流扰动。800G / 1.6T 是主力，1.6T 模块功耗约 22–25W，高密度机柜开始需要液冷笼子。CPO 被反复讨论，但可插拔模块在 2027 年前仍是交付主体。</p>
+        <div class="chart">
+          <h4>美国数据中心电力缺口（摩根士丹利中枢，GW）</h4>
+          <div class="bars">
+            <div class="bar-row"><span>2026</span><div class="bar-track"><div class="bar-fill" style="width:15%"></div></div><span class="bar-val">5</span></div>
+            <div class="bar-row"><span>2027</span><div class="bar-track"><div class="bar-fill" style="width:36%"></div></div><span class="bar-val">12</span></div>
+            <div class="bar-row"><span>2028</span><div class="bar-track"><div class="bar-fill alt" style="width:100%"></div></div><span class="bar-val">33</span></div>
+          </div>
+          <p class="note">模型估计，不是电网核准负荷。缺口扩大，说明芯片出货快于可上电容量。</p>
+        </div>
+        <div class="callout">
+          <strong>本节判断</strong>
+          电力是 2027–2028 年最硬的错配。液冷是跟随功耗上升的配套，不是独立周期。光模块需求真实，但要把 ASP 年降、交付波动和 CPO 远期替代一起折现。
+        </div>
+      </section>
+
+      <section id="labs">
+        <h2>模型公司的商业化能力</h2>
+        <p>商业化已经从“有没有用户”转到“企业是否持续付费、单位算力能否覆盖成本”。Anthropic 招股材料显示，截至 10 月 31 日年化收入 810 亿美元，第三季度收入 169.6 亿美元，环比 +47%，但经营利润由上季盈利 9.74 亿美元转为亏损 5.67 亿美元，原因是算力开支追上收入。上半年算力与基础设施开支近 90 亿美元。公司还承诺了近 9,000 亿美元的算力采购。</p>
+        <p>OpenAI 的口径更乱。公司 9 月底告诉投资者年化收入约 500 亿美元，低于此前流传的 680 亿美元，因为后者计入了合作伙伴总流水。华尔街日报称 11 月底仍约 500 亿美元，比内部四季目标低近 20%。第三季度收入约 100 亿美元，同比约 +50%。广告年化收入做到约 30 亿美元。ChatGPT 周活约 12 亿，用户规模领先，收入动能却在 GPT-6.2 之后放缓。</p>
+        <p>价格战是商业化的另一面。DeepSeek V4 把旗舰推理价格打到远低于美国闭源模型；OpenRouter 混合价格在 2026 年内大幅下行。量增可以抵消价跌，但前提是推理效率和企业预算同步扩张。摩根大通已观察到企业从“尽量多用 token”转向按结果控预算。</p>
+        <div class="callout">
+          <strong>本节判断</strong>
+          能把编程、客服、安全等可验收任务做成订阅或按结果收费的公司，商业化质量高于只卖聊天订阅的公司。收入增长若主要靠降价换调用量，对上游算力是利好，对模型公司利润是压力。
+        </div>
+      </section>
+
+      <section id="compete">
+        <h2>OpenAI、Google、Anthropic</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>维度</th><th>OpenAI</th><th>Anthropic</th><th>Google</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>收入锚</td>
+                <td>年化约 500 亿美元，净额口径</td>
+                <td>年化 810 亿美元，总额口径；净额调整约 6%–10%</td>
+                <td>云收入不单列 Gemini，Q3 云收入 307 亿美元，同比 +103%</td>
+              </tr>
+              <tr>
+                <td>分发</td>
+                <td>消费入口最强，周活约 12 亿</td>
+                <td>企业与 API 为主，大客户年收入超 10 万美元的有 1.19 万家</td>
+                <td>搜索、Workspace、Android、Cloud 全栈捆绑</td>
+              </tr>
+              <tr>
+                <td>算力</td>
+                <td>依赖微软等云与外部融资</td>
+                <td>绑定亚马逊与谷歌，并持有巨额长期算力承诺</td>
+                <td>自研 TPU 外售，云经营利润率升至 36.2%</td>
+              </tr>
+              <tr>
+                <td>资本状态</td>
+                <td>融资目标下调至最多 200 亿美元、估值约 1.25 万亿美元；秘密递表，上市或在 2027 年</td>
+                <td>11 月 IPO 募资 813 亿美元，完全稀释估值约 1.5 万亿美元；12 月 24 日市值约 2.1 万亿美元</td>
+                <td>Alphabet 用自身现金流支撑云与模型，并持有 Anthropic 约 13.3% 股份</td>
+              </tr>
+            </tbody>
+            <caption>三家公司不在同一会计口径上。比较收入前先区分总额与净额，比较估值前先区分是否已上市。</caption>
+          </table>
+        </div>
+        <div class="debate">
+          <article class="bull">
+            <h4>格局判断：三强并存，胜负手不同</h4>
+            <p>Anthropic 在企业和编程场景的收入效率更高；OpenAI 仍握有最大消费分发；Google 同时拥有模型、云、芯片和广告现金流，Cloud 积压订单 5,610 亿美元。对投资者，Alphabet 是三者里唯一能用合并报表直接验证 AI 回报的主体。</p>
+          </article>
+          <article class="bear">
+            <h4>反证：领先并不稳</h4>
+            <p>Ramp 企业支出样本里，OpenAI 旗舰仍一度领先 Claude。开源权重模型正在被大企业加码。Meta 等大客户也在减少对单一模型商的依赖。Google 搜索广告短期仍增长，但 AI Overviews 提高零点击比例，长期可能侵蚀内容生态。</p>
+          </article>
+        </div>
+        <div class="callout">
+          <strong>本节判断</strong>
+          未来三年更可能是“云厂商收租、模型商抢工作流、开源模型压价格”的分层，而不是一家通吃。OpenAI 若 2027 年上市，定价将检验 500 亿美元年化收入能否重新加速。
+        </div>
+      </section>
+
+      <section id="china">
+        <h2>智谱与 MiniMax：收入和融资结构</h2>
+        <p>两家公司都在 2026 年 1 月登陆港股，随后收入加速，但绝对规模仍小，亏损仍大，上市后又连续股权融资。把它们直接对标 OpenAI / Anthropic 的收入，会高估商业化进度。</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>项目</th>
+                <th class="num">智谱 2513.HK</th>
+                <th class="num">MiniMax 0100.HK</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>2025 年收入</td><td class="num">7.24 亿元人民币</td><td class="num">7,904 万美元</td></tr>
+              <tr><td>2026 上半年收入</td><td class="num">9.54 亿元，同比 +399.7%</td><td class="num">1.166 亿美元，同比 +283.1%</td></tr>
+              <tr><td>上半年毛利率</td><td class="num">26.4%</td><td class="num">17.9%</td></tr>
+              <tr><td>上半年亏损</td><td class="num">净亏损 20.72 亿元</td><td class="num">经调整净亏损 2.93 亿美元</td></tr>
+              <tr><td>收入结构变化</td><td class="num">API 占 86.5%</td><td class="num">开放平台占 63.4%</td></tr>
+              <tr><td>上市募资</td><td class="num">发行价 116.2 港元</td><td class="num">发行价 165 港元，约 48.2 亿港元</td></tr>
+              <tr><td>上市后再融资</td><td class="num">7 月配售约 314 亿港元；9 月配售+可转债约 393 亿港元</td><td class="num">7 月配售+可转债约 160 亿港元</td></tr>
+              <tr><td>近期市值量级</td><td class="num">12 月下旬约 2,100 亿港元</td><td class="num">12 月 24 日约 912 亿港元</td></tr>
+            </tbody>
+            <caption>智谱上半年收入已超过 2025 全年，但研发开支 21.31 亿元，约为收入的 2.2 倍。MiniMax 上半年收入也超过 2025 全年，现金余额 6 月底为 13.23 亿美元，7 月融资后现金上升，同时留下 2027 年到期可转债。</caption>
+          </table>
+        </div>
+        <p>智谱上市前完成 8 轮融资，累计约 83–84 亿元人民币，B6 轮投后估值约 244 亿元。上市后股价一度冲高，6 月附近市值报道超过万亿港元，随后大幅回撤。7 月以 1,588 港元配售，9 月再以 714 港元配售，并发行 201.4 亿元人民币零息可转债，初始转股价 892.5 港元。若到期股价低于转股价，公司需要准备现金兑付约 30 亿美元本金。</p>
+        <p>MiniMax 上市前 7 轮融资约 15.5 亿美元，阿里为最大外部股东。收入里海外占比 2025 年约 73%，上半年回落到约 61%。消费产品（Talkie / 星野、海螺）提供用户，开放平台提供增速。毛利率从 2025 年的 25.4% 降到上半年的 17.9%，说明放量阶段仍在用价格换份额。</p>
+        <div class="debate">
+          <article class="bull">
+            <h4>多头：收入结构在变好</h4>
+            <p>两家都从项目制 / 本地化部署转向按调用收费。智谱称单位 token 推理成本较年初下降 80%，并规模化使用国产芯片。若编程与智能体需求持续，收入弹性大于利润弹性。</p>
+          </article>
+          <article class="bear">
+            <h4>空头：市值仍按“中国 OpenAI”定价</h4>
+            <p>智谱上半年收入约 1.4 亿美元，对应两千亿港元市值，静态市销率极高。再融资稀释、可转债到期、国内价格战和算力出口管制，都会压制估值修复。MiniMax 52 周股价从 1,330 港元跌到 86.8 港元再反弹，交易属性强于基本面属性。</p>
+          </article>
+        </div>
+        <div class="callout">
+          <strong>本节判断</strong>
+          两家都证明了中国模型可以卖出真实收入，但还没有证明可以覆盖训练与推理开支。适合作为高风险观察仓，仓位取决于后续两个季度 API 毛利率能否继续抬升，以及是否再度折价配售。
+        </div>
+      </section>
+
+      <section id="capex">
+        <h2>未来三年 AI 基础设施资本开支</h2>
+        <p>各家口径不同，不能直接加总。比较时先看样本：五大云厂商、是否含 SpaceX、是否含租赁、是否只算现金资本开支。</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>来源</th><th>2026</th><th>2027</th><th>2028</th><th>口径</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>NVIDIA 管理层（8 月）</td><td>近 8,000 亿</td><td>1.3 万亿</td><td>—</td><td>五大云厂商资本开支</td></tr>
+              <tr><td>高盛（9 月）</td><td>约 8,000 亿</td><td>1.2 万亿，+54%</td><td>1.4 万亿，+12%</td><td>五大云厂商</td></tr>
+              <tr><td>摩根大通（11 月）</td><td>—</td><td>1.27 万亿，+58%</td><td>增速约 +14%</td><td>五大现金资本开支；强度峰值约 52% 收入</td></tr>
+              <tr><td>S&amp;P Global（12 月）</td><td>9,021 亿</td><td>1.461 万亿</td><td>1.728 万亿</td><td>六大，含 SpaceX</td></tr>
+              <tr><td>摩根士丹利（10 月）</td><td>约 1.0 万亿</td><td>1.58 万亿</td><td>1.81 万亿</td><td>含租赁；现金口径约 1.4 / 1.57 万亿</td></tr>
+              <tr><td>高盛全球基建（12 月报道）</td><td>8,610 亿</td><td>1.34 万亿</td><td>2.01 万亿</td><td>全球 AI 基础设施，含数据中心与电力</td></tr>
+            </tbody>
+            <caption>单位：美元。共识是 2027 年继续大幅增加，2028 年增速降到低双位数，绝对额仍处历史高位。</caption>
+          </table>
+        </div>
+        <div class="chart">
+          <h4>高盛五大云厂商资本开支路径（十亿美元）</h4>
+          <div class="bars">
+            <div class="bar-row"><span>2026</span><div class="bar-track"><div class="bar-fill" style="width:57%"></div></div><span class="bar-val">800</span></div>
+            <div class="bar-row"><span>2027</span><div class="bar-track"><div class="bar-fill" style="width:86%"></div></div><span class="bar-val">1,200</span></div>
+            <div class="bar-row"><span>2028</span><div class="bar-track"><div class="bar-fill alt" style="width:100%"></div></div><span class="bar-val">1,400</span></div>
+          </div>
+        </div>
+        <p>融资结构正在变化。摩根大通估计 2026 年项目贷款成数可达 70%–95%，2027 年起降到约 60%。五大云厂商 2027–2028 年合计资金缺口约 5,950 亿美元。微软是唯一被预计全程保持自由现金流转正的公司。亚马逊自由现金流可能到 2029 年仍为负。Meta 资本开支将吃掉约四分之三收入，并暂停回购至 2030 年。与此同时，该行统计到约 3,720 亿美元循环融资与信用支持，其中 NVIDIA 最大担保敞口约 1,180 亿美元。</p>
+        <div class="callout">
+          <strong>本节判断</strong>
+          基准情景：2027 年资本开支仍增长 50% 以上，上游订单饱满；2028 年增速落到 12%–15%。对设备商而言，增速下台阶本身就足以造成盈利下修，不必等到资本开支绝对值下降。
+        </div>
+      </section>
+
+      <section id="mismatch">
+        <h2>供需错配、估值泡沫与反证清单</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>环节</th><th>错配方向</th><th>持续多久</th><th>泡沫风险</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>HBM</td><td>需求大于供给</td><td>至少到 2027 年底</td><td>中：利润率已在周期高位</td></tr>
+              <tr><td>NAND / 消费 DRAM</td><td>供给开始追上</td><td>2027 年转松</td><td>高：价格已先跌</td></tr>
+              <tr><td>CoWoS</td><td>仍紧，缺口收窄</td><td>2027 年紧，2028 年大体平衡</td><td>中：扩产过快会提前结束溢价</td></tr>
+              <tr><td>电力 / 并网 / 燃机</td><td>严重短缺</td><td>至少到 2028–2029</td><td>低到中：订单真实，交付慢</td></tr>
+              <tr><td>光模块</td><td>高端仍紧</td><td>2027 年能见度仍高</td><td>中高：增长已被充分交易</td></tr>
+              <tr><td>模型与应用</td><td>用户多、付费与利润不足</td><td>取决于企业预算</td><td>高：万亿估值对百亿级收入</td></tr>
+              <tr><td>新云 / 租赁算力</td><td>短期售罄，融资依赖高</td><td>取决于再融资窗口</td><td>高：贷款成数与循环融资</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>必须同时成立的反证</h3>
+        <ul class="clean">
+          <li>若 GPU 租赁价格转跌、旧卡续约不再溢价，短缺叙事失效。</li>
+          <li>若五大云厂商 2027 年资本开支指引集体下修，而不是仅增速放缓，上游订单会先于收入见顶。</li>
+          <li>若 OpenAI / Anthropic 收入重新加速，且单位算力收入回升，应用层高估值才有基本面支撑。</li>
+          <li>若美国电力并网快于预期，芯片可能提前变成闲置产能，重演光纤过剩。</li>
+          <li>若 HBM 良率与三星份额提升快于预期，存储涨价周期会提前结束。</li>
+        </ul>
+        <h3>最终投资判断</h3>
+        <p>把组合拆成三层。底层买“电、存储带宽、封装”这些物理瓶颈，持有期看到 2027 年底。中层买能把资本开支变成云收入的平台，Alphabet 的验证最完整，NVIDIA 的验证最直接但治理折价未消。上层对模型公司只给卫星仓：Anthropic 收入质量最好，但上市后估值已不便宜；OpenAI 要等收入重新加速；智谱和 MiniMax 要等毛利率与再融资节奏，而不是等叙事。</p>
+        <p>回避把 2026 年的短缺利润率线性外推到 2028 年。ClearBridge 的匡算值得记住：若 2028 年数据中心资本开支到 1.5 万亿美元，要维持约 8% 的税前回报，2029 年需要约 1.1 万亿美元算力相关收入。这个门槛并非不可能，但远高于 2026 年已实现的收入水平。泡沫不在“AI 没有需求”，而在“需求增长赶不上已经签下的资本开支”。</p>
+      </section>
+
+      <section id="sources">
+        <h2>来源与口径</h2>
+        <p>优先使用公司财报、交易所公告和监管文件；卖方与媒体数字只在能交叉核对时采用。价格与市值取最近可得交易日，存在延迟。</p>
+        <ol class="sources">
+          <li>NVIDIA 2026-11-17 第三财季业绩稿、CFO commentary；2026-08-26 第二财季电话会；2026-07-26 10-Q。</li>
+          <li>Micron 2026-12-17 财季业绩；SK hynix 2026-10-28 第三季度业绩；Counterpoint 2026Q3 HBM 份额。</li>
+          <li>TrendForce 2026-12-24 HBM 份额预测；DRAMeXchange / 行业报道中的 11 月 NAND 合约价。</li>
+          <li>TSMC 2026-10-15 第三季度报告与电话会；J.P. Morgan 2026-12-18 CoWoS 更新。</li>
+          <li>Alphabet 2026-10-28 第三季度业绩；Google Cloud 收入 307.09 亿美元。</li>
+          <li>Anthropic IPO 报道（Reuters，2026-11-19）及招股披露的收入、算力承诺；Axios 关于总额/净额口径的说明。</li>
+          <li>OpenAI 收入：CNBC / Reuters 转述 WSJ，2026-12-04。</li>
+          <li>智谱 2025 年报、2026 中报、7 月与 9 月配售及可转债公告；MiniMax 2025 年报、2026 中报、7 月融资公告。</li>
+          <li>Vertiv 2026-10-28 第三季度业绩；Morgan Stanley 电力缺口；S&amp;P Global、Goldman Sachs、J.P. Morgan 资本开支口径。</li>
+          <li>美国商务部 BIS 2026-11-19《Addressing Remote Access to Advanced Semiconductors》。</li>
+          <li>中际旭创、新易盛 2026 年半年报与三季报公开数据。</li>
+        </ol>
+        <p class="disclaimer">本页是研究备忘录，用于梳理公开信息、对立观点与情景判断，不构成任何证券买卖建议。预测数字来自第三方，可能被后续财报修正。投资决策需结合自身风险承受能力，并复核原始文件。</p>
+      </section>
+    </main>
+  </div>
+  <script src="report.js"></script>
+</body>
+</html>

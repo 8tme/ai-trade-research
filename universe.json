@@ -1,0 +1,65 @@
+{
+  "asOfNote": "行情来自腾讯财经与 Naver；估值倍数取自行情字段，亏损股 PE 为负。",
+  "benchmarks": [
+    { "id": "SMH", "name": "半导体 ETF", "source": "tencent", "symbol": "usSMH.OQ" },
+    { "id": "QQQ", "name": "纳斯达克 100", "source": "tencent", "symbol": "usQQQ.OQ" }
+  ],
+  "sectors": [
+    {
+      "id": "memory",
+      "name": "存储",
+      "chain": "晶圆 → DRAM/NAND/HBM → 模组与 SSD → 服务器与手机",
+      "cycle": "强周期。HBM 仍紧，通用 DRAM/NAND 已出现价格裂口。高毛利率本身就是周期高位信号。",
+      "valuationNote": "存储股看中周期利润，不宜把短缺年 PE 线性外推。"
+    },
+    {
+      "id": "semi",
+      "name": "半导体",
+      "chain": "设备/材料 → 设计 → 代工与先进封装 → GPU/ASIC → 服务器",
+      "cycle": "AI 资本开支仍在扩张，但 2028 年增速可能下台阶。定制芯片出货份额上升，不自动等于 GPU 收入下降。",
+      "valuationNote": "设备与代工看订单能见度；设计公司看份额与毛利率能否守住。"
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "chain": "电力与机房 → 云与新云 → 模型与应用 → 光模块与网络",
+      "cycle": "上游订单真实，下游收入与资本开支仍不匹配。模型股收入规模小、再融资频繁。",
+      "valuationNote": "云平台可用经营利润验证；模型股更适合卫星仓，先看收入与毛利率。"
+    },
+    {
+      "id": "tech",
+      "name": "科技",
+      "chain": "平台、软件、终端与云基础设施",
+      "cycle": "对利率、资本开支和风险偏好敏感。趋势交易要先看周线，再看日线结构。",
+      "valuationNote": "平台股用 PE 与自由现金流交叉看，避免只看远期叙事。"
+    }
+  ],
+  "tickers": [
+    { "id": "MU", "name": "美光", "sector": "memory", "source": "tencent", "symbol": "usMU.OQ", "ccy": "USD" },
+    { "id": "WDC", "name": "西部数据", "sector": "memory", "source": "tencent", "symbol": "usWDC.OQ", "ccy": "USD" },
+    { "id": "STX", "name": "希捷", "sector": "memory", "source": "tencent", "symbol": "usSTX.OQ", "ccy": "USD" },
+    { "id": "000660", "name": "SK海力士", "sector": "memory", "source": "naver", "symbol": "000660", "ccy": "KRW" },
+    { "id": "005930", "name": "三星电子", "sector": "memory", "source": "naver", "symbol": "005930", "ccy": "KRW" },
+    { "id": "NVDA", "name": "英伟达", "sector": "semi", "source": "tencent", "symbol": "usNVDA.OQ", "ccy": "USD" },
+    { "id": "TSM", "name": "台积电", "sector": "semi", "source": "tencent", "symbol": "usTSM.N", "ccy": "USD" },
+    { "id": "AVGO", "name": "博通", "sector": "semi", "source": "tencent", "symbol": "usAVGO.OQ", "ccy": "USD" },
+    { "id": "AMD", "name": "AMD", "sector": "semi", "source": "tencent", "symbol": "usAMD.OQ", "ccy": "USD" },
+    { "id": "ASML", "name": "阿斯麦", "sector": "semi", "source": "tencent", "symbol": "usASML.OQ", "ccy": "USD" },
+    { "id": "AMAT", "name": "应用材料", "sector": "semi", "source": "tencent", "symbol": "usAMAT.OQ", "ccy": "USD" },
+    { "id": "688981", "name": "中芯国际", "sector": "semi", "source": "tencent", "symbol": "sh688981", "ccy": "CNY" },
+    { "id": "002371", "name": "北方华创", "sector": "semi", "source": "tencent", "symbol": "sz002371", "ccy": "CNY" },
+    { "id": "GOOGL", "name": "Alphabet", "sector": "ai", "source": "tencent", "symbol": "usGOOGL.OQ", "ccy": "USD" },
+    { "id": "MSFT", "name": "微软", "sector": "ai", "source": "tencent", "symbol": "usMSFT.OQ", "ccy": "USD" },
+    { "id": "META", "name": "Meta", "sector": "ai", "source": "tencent", "symbol": "usMETA.OQ", "ccy": "USD" },
+    { "id": "AMZN", "name": "亚马逊", "sector": "ai", "source": "tencent", "symbol": "usAMZN.OQ", "ccy": "USD" },
+    { "id": "ORCL", "name": "甲骨文", "sector": "ai", "source": "tencent", "symbol": "usORCL.N", "ccy": "USD" },
+    { "id": "VRT", "name": "Vertiv", "sector": "ai", "source": "tencent", "symbol": "usVRT.N", "ccy": "USD" },
+    { "id": "ANET", "name": "Arista", "sector": "ai", "source": "tencent", "symbol": "usANET.N", "ccy": "USD" },
+    { "id": "300308", "name": "中际旭创", "sector": "ai", "source": "tencent", "symbol": "sz300308", "ccy": "CNY" },
+    { "id": "300502", "name": "新易盛", "sector": "ai", "source": "tencent", "symbol": "sz300502", "ccy": "CNY" },
+    { "id": "02513", "name": "智谱", "sector": "ai", "source": "tencent", "symbol": "hk02513", "ccy": "HKD" },
+    { "id": "00100", "name": "MiniMax", "sector": "ai", "source": "tencent", "symbol": "hk00100", "ccy": "HKD" },
+    { "id": "AAPL", "name": "苹果", "sector": "tech", "source": "tencent", "symbol": "usAAPL.OQ", "ccy": "USD" },
+    { "id": "SMH", "name": "半导体ETF", "sector": "semi", "source": "tencent", "symbol": "usSMH.OQ", "ccy": "USD" }
+  ]
+}

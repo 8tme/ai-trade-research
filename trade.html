@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>交易研究台</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,560&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="site-nav.css" />
+</head>
+<body>
+<nav class="site-nav" aria-label="站点导航">
+  <a class="site-brand" href="index.html">AI 产业链研究 · 交易台</a>
+  <div>
+    <a href="index.html">行业研究</a>
+    <a href="trade.html" class="active">交易研究台</a>
+  </div>
+</nav>
+  <header class="top">
+    <div>
+      <p class="brand">交易研究台</p>
+      <h1 id="title">加载中</h1>
+    </div>
+    <div class="quote">
+      <strong id="price">—</strong>
+      <span id="chg">—</span>
+    </div>
+    <p id="status">准备读取观察池</p>
+  </header>
+
+  <div class="desk">
+    <aside id="universe" class="universe"></aside>
+
+    <main>
+      <section class="chart-wrap">
+        <canvas id="chart" aria-label="日线结构图"></canvas>
+        <p class="legend">近 120 根日线。金线 MA20，蓝线 MA50，色块为未回补 FVG。</p>
+      </section>
+
+      <nav class="tabs">
+        <button type="button" data-tab="chain" class="active">产业链与估值</button>
+        <button type="button" data-tab="analog">历史类比</button>
+        <button type="button" data-tab="structure">结构</button>
+        <button type="button" data-tab="test">规则回测</button>
+        <button type="button" data-tab="review">周复盘</button>
+      </nav>
+      <section id="panel" class="panel"></section>
+    </main>
+
+    <aside class="decision">
+      <p class="gate" id="gate">等待计算</p>
+      <div id="mtf" class="mtf"></div>
+      <article id="long" class="plan"></article>
+      <article id="short" class="plan"></article>
+      <p class="hint">点选预案会把对应止损和目标画到图上。系统只给研究框架，不构成下单指令。</p>
+    </aside>
+  </div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
